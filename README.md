@@ -1,6 +1,12 @@
-## Hi there 👋
+# Hi, I'm HidraE 👋
 
-### 🛠️ Skills & Tools
+IT support & cybersecurity enthusiast focused on **network security**, **Linux administration**, and **AI-driven config auditing**.
+
+- 🔧 Currently building [it-support-kit](https://github.com/Hidra1235/it-support-kit): network docs, troubleshooting guides, and admin checklists
+- 🌱 Learning: deeper network security & Linux hardening
+
+
+## 🛠️ Skills & Tools
 
 ![Google IT Support](https://img.shields.io/badge/Google%20IT%20Support-4285F4?style=flat&logo=google&logoColor=white)
 ![Technical Support](https://img.shields.io/badge/Technical%20Support-4285F4?style=flat)
