@@ -1,4 +1,4 @@
-# Hi there, I'm Hidra 👋
+# 👋 Hi there, I'm Hidra 
 
 IT support & cybersecurity enthusiast focused on **network security**, **Linux administration**, and **AI-driven config auditing**.
 
